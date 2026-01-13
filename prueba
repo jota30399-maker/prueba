@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FutureWear | Nike & Adidas</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --card: #111;
+      --primary: #00f6ff;
+      --text: #ffffff;
+      --muted: #aaaaaa;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Orbitron', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #222;
+    }
+
+    header h1 {
+      color: var(--primary);
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      margin-left: 20px;
+      color: var(--text);
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .hero {
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(145deg, #000, #111);
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero span {
+      color: var(--primary);
+    }
+
+    section {
+      padding: 80px 40px;
+    }
+
+    section h2 {
+      margin-bottom: 40px;
+    }
+
+    .brands {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+    }
+
+    .brand-card {
+      background: var(--card);
+      padding: 30px;
+      border-radius: 15px;
+      border: 1px solid #222;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .brand-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 30px rgba(0, 246, 255, 0.2);
+    }
+
+    .brand-card h3 {
+      margin-bottom: 15px;
+      color: var(--primary);
+    }
+
+    .brand-card p {
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .brand-card button {
+      background: transparent;
+      border: 1px solid var(--primary);
+      color: var(--primary);
+      padding: 10px 20px;
+      cursor: pointer;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    .brand-card button:hover {
+      background: var(--primary);
+      color: #000;
+    }
+
+    footer {
+      padding: 30px;
+      text-align: center;
+      border-top: 1px solid #222;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .hero h2 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>FutureWear</h1>
+    <nav>
+      <a href="#nike">Nike</a>
+      <a href="#adidas">Adidas</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div>
+        <h2>El futuro del <span>streetwear</span></h2>
+        <p>Ropa y calzado de alto nivel</p>
+      </div>
+    </section>
+
+    <section id="nike">
+      <h2>NIKE</h2>
+      <div class="brands">
+        <div class="brand-card">
+          <h3>Zapatillas Nike</h3>
+          <p>Modelos innovadores con tecnología de alto rendimiento.</p>
+          <button>Ver catálogo</button>
+        </div>
+        <div class="brand-card">
+          <h3>Ropa Nike</h3>
+          <p>Diseño deportivo con estilo urbano.</p>
+          <button>Ver catálogo</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="adidas">
+      <h2>ADIDAS</h2>
+      <div class="brands">
+        <div class="brand-card">
+          <h3>Zapatillas Adidas</h3>
+          <p>Comodidad, innovación y diseño futurista.</p>
+          <button>Ver catálogo</button>
+        </div>
+        <div class="brand-card">
+          <h3>Ropa Adidas</h3>
+          <p>Moda deportiva con identidad global.</p>
+          <button>Ver catálogo</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 FutureWear · Diseño profesional
+  </footer>
+
+</body>
+</html>
